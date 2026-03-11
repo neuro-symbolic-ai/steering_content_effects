@@ -14,5 +14,18 @@ Conditional steering
 
 `python activation_steering.py --feature steering --conditional --layers-scope third --model-name google/gemma-2-2b-it --train-size 10 --test-size 10 --seed 0`
 
+# Reference
 
+```
+@misc{valentino2026mitigatingcontenteffectsreasoning,
+      title={Mitigating Content Effects on Reasoning in Language Models through Fine-Grained Activation Steering}, 
+      author={Marco Valentino and Geonhee Kim and Dhairya Dalal and Zhixue Zhao and André Freitas},
+      year={2026},
+      eprint={2505.12189},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2505.12189}, 
+}
+```
+If you have any questions, feel free to reach out at m.valentino@sheffield.ac.uk
 
